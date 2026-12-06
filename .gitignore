@@ -2,3 +2,10 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Large datasets and training outputs (kept on laptop only)
+Assignment_07/cats_and_dogs_filtered/
+*.zip
+Assignment_10/logs/
+Assignment_10/checkpoints/
+*.keras
