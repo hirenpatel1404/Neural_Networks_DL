@@ -9,3 +9,10 @@ Assignment_07/cats_and_dogs_filtered/
 Assignment_10/logs/
 Assignment_10/checkpoints/
 *.keras
+Final_Project/garbage_data/
+Final_Project/garbage_split/
+Final_Project/tuner_logs/
+*.mat
+
+# Private face photos and notebook with face images (PDF says: do not upload to public repos)
+Assignment_13/
